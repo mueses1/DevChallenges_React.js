@@ -1,0 +1,244 @@
+/* ======== ESTILOS GLOBALES ======== */
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('./assets/img-fondo/bg-cafe-lg.jpg');
+    background-size: 100% 30vh;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-color: #111315;
+    height: auto;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #FEF7EE;
+}
+
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.container {
+    max-width: 1300px;
+    margin: 60px auto;
+    padding: 15px;
+}
+
+/* ======== SECCIÓN DE COLECCIÓN ======== */
+.collection {
+    position: relative;
+    background-color: #1B1D1F;
+    border-radius: 20px;
+    padding: 60px 40px;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* ======== VECTOR DE FONDO ======== */
+.vector-bg {
+    position: absolute;
+    top: 14.2%;
+    left: 62%;
+    transform: translate(-50%, -50%) scale(1.2);
+    width: 70%;
+    max-width: 250px;
+    opacity: 0.5;
+    filter: brightness(1.2);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* ======== CONTENIDO DE LA COLECCIÓN ======== */
+.collection .title,
+.collection .desc,
+.collection .tabs {
+    position: relative;
+    z-index: 2;
+}
+
+/* ======== TITULO Y DESCRIPCIÓN ======== */
+.title {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.desc {
+    font-size: 1.1em;
+    color: #6E757D;
+    margin-bottom: 25px;
+    line-height: 1.5;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ======== TABS DE FILTRO ======== */
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+    gap: 10px;
+}
+
+.tab {
+    padding: 10px 22px;
+    background-color: #2A2D2F;
+    color: #AAAAAA;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    font-size: 1em;
+}
+
+.tab:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.tab.selected {
+    background-color: #4B4F51;
+    color: white;
+}
+
+/* ======== GRID DE TARJETAS ======== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* ======== TARJETAS DE PRODUCTO ======== */
+.card {
+    background-color: #1B1D1F;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    color: #FEF7EE;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: inherit;
+    display: block;
+}
+
+/* ======== ETIQUETA POPULAR ======== */
+.popular {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #F6C768;
+    color: #1B1D1F;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: 700;
+}
+
+/* ======== INFORMACIÓN DEL PRODUCTO ======== */
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 14px 16px 6px;
+    font-size: 1em;
+}
+
+.name {
+    font-weight: 600;
+}
+
+/* ======== PRECIO Y SOLD OUT ======== */
+.price-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    min-height: 30px;
+}
+
+.price {
+    background-color: #BEE3CC;
+    color: #000000;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95em;
+}
+
+.soldout {
+    position: absolute;
+    top: 100%;
+    margin-top: 6px;
+    right: 0;
+    color: #ED735D;
+    font-weight: 600;
+    font-size: 0.9em;
+}
+
+/* ======== RATING ======== */
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 16px 16px;
+    font-size: 0.9em;
+    color: #6F757C;
+    text-align: left;
+}
+
+.rating img {
+    width: 18px;
+    height: 18px;
+}
+
+.rating-value {
+    color: #FEF7EE;
+    font-weight: 600;
+}
+
+/* ======== MEDIA QUERIES ======== */
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collection {
+        padding: 30px 20px;
+    }
+
+    .title {
+        font-size: 2em;
+    }
+
+    .desc {
+        font-size: 1em;
+    }
+
+    .tabs {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tab {
+        width: 80%;
+    }
+
+    .vector-bg {
+        width: 100%;
+        top: 60%;
+        opacity: 0.08;
+    }
+}
