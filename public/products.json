@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Nike Air Zoom Pegasus 38",
+    "price": 5900,
+    "currency": "USD",
+    "description": "Zapatillas deportivas de alto rendimiento con mediasuela responsiva y ajuste transpirable.",
+    "images": [
+      "/src/assets/img/shoe_image.jpg",
+      "/src/assets/img/shoe_image@2x.jpg",
+      "/src/assets/img/shoe_image@3x.jpg"
+    ],
+    "rating": 4.6,
+    "reviews": 125
+  }
+]
